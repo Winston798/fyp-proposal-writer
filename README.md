@@ -3,150 +3,150 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Skill Framework](https://img.shields.io/badge/Framework-Codex%20Skills-blue)](https://github.com/codex)
 
-> An AI-powered skill framework for guiding Final Year Project (FYP) research proposal writing in computing, software engineering, and data science.
+> 一个 AI 驱动的技能框架，用于指导计算机、软件工程和数据科学专业的毕业设计（FYP）研究提案撰写。
 
-## Overview
+## 项目概述
 
-**FYP Proposal Writer** is a structured skill designed to act as a proposal coach, co-writer, and reviewer. It transforms the FYP proposal writing process from an overwhelming task into a systematic, evidence-based workflow.
+**FYP Proposal Writer** 是一个结构化的技能框架，旨在充当提案教练、协作者和审稿人。它将 FYP 提案撰写过程从一个令人望而生畏的任务转变为一个系统化、基于证据的工作流程。
 
-Whether you're starting from a raw idea, refining a topic, conducting literature reviews, or polishing your final draft, this skill provides:
+无论你处于哪个阶段——从初步想法开始、精炼选题、进行文献综述，还是润色终稿——本技能都能提供：
 
-- **Structured workflows** for every stage of proposal development
-- **Evidence-based validation** protocols (3-Paper Evidence Rule)
-- **Academic rigor** without sacrificing undergraduate feasibility
-- **Automated auditing** tools for mechanical checks
+- **结构化工作流**：覆盖提案开发的每个阶段
+- **循证验证协议**：基于 3 篇文献证据规则的研究缺口验证
+- **学术严谨性**：在确保本科生可行性的前提下保持学术标准
+- **自动化审计工具**：提供机械性检查与自动化支持
 
-## Features
+## 核心功能
 
-### Core Capabilities
+### 主要能力
 
-- **Topic Ideation & Narrowing**: Convert broad interests into researchable problems using the MERIT framework (Manageable, Ethical, Researchable, Interesting, Telling)
-- **Literature Synthesis**: Build evidence matrices and validate research gaps with peer-reviewed sources
-- **Proposal Drafting**: Section-by-section guidance following standard academic templates
-- **Methodology Design**: Align objectives with methods, metrics, and evaluation plans
-- **Quality Assurance**: Automated auditing plus expert-level review checklists
+- **选题构思与聚焦**：利用 MERIT 框架（Manageable, Ethical, Researchable, Interesting, Telling）将宽泛兴趣转化为可研究的问题
+- **文献综合**：构建证据矩阵，并通过同行评审来源验证研究缺口
+- **提案撰写**：按照标准学术模板，提供逐节指导
+- **方法设计**：将研究目标与方法、指标和评估计划对齐
+- **质量保证**：结合自动化审计与专家级审查清单
 
-### Built-in Safeguards
+### 内置安全机制
 
-- **Anti-fabrication Protocol**: Never invents references, datasets, or findings
-- **3-Paper Evidence Rule**: Every claimed research gap requires evidence from ≥3 peer-reviewed papers
-- **Gap Verification**: Structured validation before any drafting begins
-- **Scope Realism**: Keeps proposals achievable within undergraduate constraints
+- **反伪造协议**：绝不虚构参考文献、数据集或研究发现
+- **3 篇文献证据规则**：每个声称的研究缺口都需要 ≥3 篇同行评审论文的支持
+- **缺口验证**：在任何起草工作开始之前进行结构化验证
+- **范围现实性**：确保提案在本科生能力范围内可实现
 
-## Repository Structure
+## 仓库结构
 
 ```
 fyp-proposal-writer/
-├── SKILL.md                           # Main skill definition and workflow
+├── SKILL.md                           # 核心技能定义与工作流
 ├── agents/
-│   └── openai.yaml                    # Agent configuration
+│   └── openai.yaml                    # 智能体配置
 ├── assets/
-│   ├── gap-evidence-template.md       # Research gap validation worksheet
-│   ├── proposal-template.md           # Markdown proposal drafting template
-│   └── synthesis-matrix-template.csv  # Literature synthesis matrix
+│   ├── gap-evidence-template.md       # 研究缺口验证工作表
+│   ├── proposal-template.md           # Markdown 提案起草模板
+│   └── synthesis-matrix-template.csv  # 文献综合矩阵
 ├── references/
-│   ├── gap-verification-protocol.md   # Gap validation rules and criteria
-│   ├── literature-synthesis-and-gap.md # Literature review methodology
-│   ├── methodology-evaluation-design.md # Research design guidelines
-│   ├── proposal-section-playbook.md   # Section-by-section writing guide
-│   └── revision-quality-gates.md    # Review and revision checklists
+│   ├── gap-verification-protocol.md   # 缺口验证规则与标准
+│   ├── literature-synthesis-and-gap.md # 文献综述方法论
+│   ├── methodology-evaluation-design.md # 研究设计指南
+│   ├── proposal-section-playbook.md   # 逐节撰写指南
+│   └── revision-quality-gates.md    # 审查与修订清单
 └── scripts/
-    └── audit_proposal.py              # Automated proposal auditing tool
+    └── audit_proposal.py              # 自动化提案审计工具
 ```
 
-## Tech Stack
+## 技术栈
 
-| Component | Technology | Purpose |
+| 组件 | 技术 | 用途 |
 |-----------|------------|---------|
-| Skill Framework | Codex Skills | AI agent orchestration |
-| Agent Config | YAML | LLM behavior specification |
-| Templates | Markdown | Human-readable document templates |
-| Data | CSV | Structured literature matrices |
-| Automation | Python 3.8+ | Proposal auditing and validation |
+| 技能框架 | Codex Skills | AI 智能体编排 |
+| 智能体配置 | YAML | 大语言模型行为规范 |
+| 模板 | Markdown | 人类可读的文档模板 |
+| 数据 | CSV | 结构化文献矩阵 |
+| 自动化 | Python 3.8+ | 提案审计与验证 |
 
-## Installation
+## 安装指南
 
-### Prerequisites
+### 环境要求
 
-- Python 3.8 or higher
+- Python 3.8 或更高版本
 - Git
 
-### Setup
+### 安装步骤
 
-1. Clone the repository:
+1. 克隆仓库：
 ```bash
 git clone https://github.com/Winston798/fyp-proposal-writer.git
 cd fyp-proposal-writer
 ```
 
-2. (Optional) Set up Python environment:
+2. （可选）创建 Python 虚拟环境：
 ```bash
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate  # Windows 系统: venv\Scripts\activate
 ```
 
-3. The skill is ready to use. Integrate it with your Codex-compatible AI agent framework.
+3. 技能已准备就绪。将其集成到兼容 Codex 的 AI 智能体框架中即可使用。
 
-## Usage
+## 使用说明
 
-### Quick Start
+### 快速开始
 
-1. **Topic Exploration**: Start with your rough idea. The skill will help narrow it using the MERIT criteria.
+1. **选题探索**：从粗略想法开始。本技能将使用 MERIT 标准帮助你聚焦主题。
 
-2. **Gap Validation**: Before writing, use `assets/gap-evidence-template.md` to collect evidence from at least 3 papers.
+2. **缺口验证**：在撰写前，使用 `assets/gap-evidence-template.md` 收集至少 3 篇论文的证据。
 
-3. **Literature Synthesis**: Fill out `assets/synthesis-matrix-template.csv` to organize your sources.
+3. **文献综合**：填写 `assets/synthesis-matrix-template.csv` 以系统化组织你的来源。
 
-4. **Drafting**: Follow `references/proposal-section-playbook.md` for section-by-section guidance.
+4. **起草撰写**：遵循 `references/proposal-section-playbook.md` 进行逐节指导。
 
-5. **Auditing**: Run the automated checker:
+5. **自动化审计**：运行自动检查工具：
 ```bash
 python scripts/audit_proposal.py your_proposal.md
 ```
 
-6. **Review**: Use `references/revision-quality-gates.md` for final quality checks.
+6. **专家审查**：使用 `references/revision-quality-gates.md` 进行最终质量检查。
 
-### Workflow Stages
+### 工作流阶段
 
-| Stage | Key Document | Action |
+| 阶段 | 关键文档 | 操作内容 |
 |-------|-------------|--------|
-| 1. Diagnose | `SKILL.md` §Diagnose | Define deliverable and constraints |
-| 2. Research Core | `references/literature-synthesis-and-gap.md` | Validate gap with 3-paper evidence |
-| 3. Ground | `references/gap-verification-protocol.md` | Confirm gap strength ≥ 6/10 |
-| 4. Draft | `references/proposal-section-playbook.md` | Write sections with funnel structure |
-| 5. Methodology | `references/methodology-evaluation-design.md` | Design experiments and metrics |
-| 6. Audit | `scripts/audit_proposal.py` + `references/revision-quality-gates.md` | Mechanical + expert review |
+| 1. 诊断 | `SKILL.md` §Diagnose | 确定交付物与约束条件 |
+| 2. 研究核心 | `references/literature-synthesis-and-gap.md` | 用 3 篇文献证据验证缺口 |
+| 3. 确立基础 | `references/gap-verification-protocol.md` | 确认缺口强度 ≥ 6/10 |
+| 4. 起草 | `references/proposal-section-playbook.md` | 按漏斗结构逐节撰写 |
+| 5. 方法设计 | `references/methodology-evaluation-design.md` | 设计实验与指标 |
+| 6. 审计 | `scripts/audit_proposal.py` + `references/revision-quality-gates.md` | 机械检查 + 专家审查 |
 
-## Methodology
+## 方法论
 
-This skill follows a **research-first, evidence-driven** approach:
+本技能遵循**研究优先、循证驱动**的方法：
 
-1. **No Drafting Without Evidence**: Problem statements and gap claims require validated evidence
-2. **Structured Synthesis**: Literature is organized into matrices before prose writing
-3. **Alignment Checks**: Every objective links to a method, metric, and evidence source
-4. **Iterative Refinement**: Multiple quality gates before finalization
+1. **无证据不起草**：问题陈述和缺口声明都需要经过验证的证据支持
+2. **结构化综合**：文献在撰写正文前被组织成矩阵
+3. **对齐检查**：每个研究目标都关联到方法、指标和证据来源
+4. **迭代完善**：在定稿前设置多个质量关卡
 
-## Contributing
+## 参与贡献
 
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+我们欢迎各种形式的贡献！请查看 [CONTRIBUTING.md](CONTRIBUTING.md) 了解贡献指南。
 
-### Areas for Contribution
+### 贡献方向
 
-- Additional methodology templates for specialized domains
-- Enhanced audit scripts with automated citation checking
-- Translations for non-English academic contexts
-- Integration with reference managers (Zotero, Mendeley, etc.)
+- 为特定领域增加方法论模板
+- 增强审计脚本，增加自动引用检查功能
+- 为非英语学术环境提供翻译
+- 与文献管理工具集成（Zotero、Mendeley 等）
 
-## License
+## 开源协议
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+本项目采用 MIT 许可证 - 详情见 [LICENSE](LICENSE) 文件。
 
-## Acknowledgments
+## 致谢
 
-- Built for undergraduate computing and data science students worldwide
-- Inspired by rigorous academic writing pedagogy and evidence-based research methods
-- Designed with feedback from FYP supervisors and students
+- 为全球计算机和数据科学专业本科生而构建
+- 灵感来源于严谨的学术写作教学法与循证研究方法
+- 在 FYP 导师和学生的反馈基础上设计而成
 
 ---
 
-**Disclaimer**: This tool provides guidance and structure for academic writing. Users are responsible for ensuring their work complies with their institution's academic integrity policies.
+**免责声明**：本工具为学术写作提供指导与结构。用户有责任确保其作品符合所在机构的学术诚信政策。
