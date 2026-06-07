@@ -1,0 +1,4 @@
+interface:
+  display_name: "FYP Proposal Writer"
+  short_description: "Guide complete FYP proposal drafting and review"
+  default_prompt: "Use $fyp-proposal-writer to guide me from topic idea to a polished FYP proposal draft."
