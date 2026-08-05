@@ -4,7 +4,6 @@
 [![Research Workflow](https://img.shields.io/badge/Workflow-Evidence--Driven-8B5CF6?style=flat-square)](references/gap-verification-protocol.md)
 [![Python Auditor](https://img.shields.io/badge/Python-Proposal%20Auditor-3776AB?style=flat-square&logo=python&logoColor=white)](scripts/audit_proposal.py)
 [![License: MIT](https://img.shields.io/github/license/Winston798/fyp-proposal-writer?style=flat-square&color=F4B400)](LICENSE)
-[![Last Commit](https://img.shields.io/github/last-commit/Winston798/fyp-proposal-writer?style=flat-square&color=2EA44F)](https://github.com/Winston798/fyp-proposal-writer/commits/main)
 
 > 一个 AI 驱动的技能框架，用于指导计算机、软件工程和数据科学专业的毕业设计（FYP）研究提案撰写。
 
